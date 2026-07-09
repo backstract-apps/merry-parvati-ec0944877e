@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: merry-parvati-ec0944877e-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: merry-parvati-ec0944877e
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
